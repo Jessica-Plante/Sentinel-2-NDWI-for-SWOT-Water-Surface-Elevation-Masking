@@ -17,12 +17,6 @@ This script was developed to identify surface water presence using Sentinel-2 im
 - **Date range**: July 10-12, 2024; August 12–14, 2024; September 8-10, 2024
 - **Cloud cover**: Images with less than 20% cloud cover are selected
 
-## NDWI Formula
-
-\[
-\text{NDWI} = \frac{\text{Green} - \text{NIR}}{\text{Green} + \text{NIR}}
-\]
-a
 ## Requirements
 
 - A [Google Earth Engine account](https://earthengine.google.com/)
